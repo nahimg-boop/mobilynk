@@ -1,23 +1,23 @@
-# MOBILYNK · Landing Page B2B
+# MOBILYNK · Landing Page B2B (Netlify)
 
-Landing page estática, mobile-first y sin dependencias de compilación para **MOBILYNK** (socio/distribuidor independiente B2B para T-Mobile y Verizon Business).
+Landing page estática, mobile-first y lista para publicar en **Netlify** para **MOBILYNK** (socio/distribuidor independiente B2B para T-Mobile y Verizon Business).
 
 ## Configurar tu número de WhatsApp
 
-Abre `script.js` y reemplaza la constante en la línea 7:
+En `script.js` (línea 7) está configurado el número de WhatsApp:
 
 ```js
-const WHATSAPP_NUMBER = "1XXXXXXXXXX";
+const WHATSAPP_NUMBER = "14078668625";
 ```
 
-Usa el código de país (`1` para EE. UU.) sin signo `+`, sin espacios ni guiones. Ejemplo: `"13055550199"`.
+Si alguna vez necesitas cambiarlo, usa el código de país (`1` para EE. UU.) sin signo `+`, sin espacios ni guiones.
 
-## Despliegue en 1 minuto
+## Despliegue en Netlify
 
-### Opción 1: Netlify Drop
-1. Ve a [app.netlify.com/drop](https://app.netlify.com/drop).
-2. Arrastra la carpeta `mobilynk` completa (`index.html`, `styles.css`, `script.js`).
+El proyecto incluye `netlify.toml` listo para publicar desde la raíz (`.`) sin comando de compilación:
 
-### Opción 2: Vercel
-1. Sube la carpeta a un repositorio de GitHub (o usa `npx vercel` dentro de la carpeta `mobilynk`).
-2. Selecciona **Other / Static HTML** (no requiere comando de build; el directorio de salida es `.`).
+1. Entra a [app.netlify.com](https://app.netlify.com).
+2. Haz clic en **Add new site** → **Import an existing project** → **GitHub**.
+3. Elige el repositorio `nahimg-boop/mobilynk`.
+4. Netlify detectará automáticamente `netlify.toml` (`Publish directory: .`, sin *Build command*).
+5. Haz clic en **Deploy site**.
