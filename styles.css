@@ -112,7 +112,7 @@ svg {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
 }
 
 .brand {
@@ -121,9 +121,10 @@ svg {
   gap: 10px;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 1.15rem;
+  font-size: 1.1rem;
   letter-spacing: 0.08em;
   color: var(--text-primary);
+  flex-shrink: 0;
 }
 
 .brand-mark {
@@ -148,6 +149,58 @@ svg {
 .desktop-nav a:hover,
 .desktop-nav a:focus-visible {
   color: var(--text-primary);
+}
+
+.header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 3px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-strong);
+  gap: 2px;
+}
+
+.lang-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 32px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.lang-btn:hover {
+  color: var(--text-primary);
+}
+
+.lang-btn:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 1px;
+}
+
+.lang-btn.is-active {
+  background-color: var(--accent-blue);
+  color: #FFFFFF;
 }
 
 /* ==========================================================================
@@ -184,8 +237,8 @@ svg {
 
 .btn-nav {
   min-height: 40px;
-  padding: 9px 18px;
-  font-size: 0.9rem;
+  padding: 9px 14px;
+  font-size: 0.88rem;
   border-radius: 10px;
   background-color: var(--accent-blue);
   color: #FFFFFF;
@@ -357,7 +410,7 @@ svg {
 
 .metric-value {
   font-family: var(--font-display);
-  font-size: 1.12rem;
+  font-size: clamp(0.95rem, 3.6vw, 1.12rem);
   font-weight: 800;
   color: var(--text-primary);
   letter-spacing: -0.02em;
