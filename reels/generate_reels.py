@@ -421,57 +421,38 @@ def render_scene_frame(reel: dict, scene: dict, scene_idx: int, total_scenes: in
 
 
 def generate_ambient_bed(duration_sec: float, out_wav: Path, seed_offset: int = 0) -> None:
-    """Synthesizes a warm, copyright-free corporate ambient music bed in pure Python."""
-    sr = 44100
-    n_samples = int(sr * (duration_sec + 1.0))
-    # Gentle modern corporate chord progressions (Hz)
-    progressions = [
-        [(220.00, 261.63, 329.63, 392.00), (174.61, 220.00, 261.63, 329.63), (196.00, 246.94, 293.66, 392.00), (164.81, 196.00, 246.94, 329.63)],
-        [(196.00, 246.94, 293.66, 369.99), (164.81, 196.00, 246.94, 293.66), (146.83, 185.00, 220.00, 293.66), (174.61, 220.00, 261.63, 329.63)],
-    ]
-    chords = progressions[seed_offset % len(progressions)]
-    chord_len = 4.0  # seconds per chord
-    beat_len = 0.5   # 120 BPM subtle pulse
-
-    buf = bytearray(n_samples * 2)
-    two_pi = 2.0 * math.pi
-    fade_in = 0.6
-    fade_out = 1.2
-
-    for i in range(n_samples):
-        t = i / sr
-        chord = chords[int(t // chord_len) % len(chords)]
-        chord_pos = (t % chord_len) / chord_len
-        # Soft pad envelope
-        pad_env = 0.72 + 0.28 * math.sin(math.pi * chord_pos)
-
-        val = 0.0
-        for f in chord:
-            val += math.sin(two_pi * f * t) * 0.20
-            val += math.sin(two_pi * (f * 0.5) * t) * 0.07
-        val *= pad_env
-
-        # Very gentle muted rhythmic pulse
-        beat_pos = t % beat_len
-        if beat_pos < 0.09:
-            pulse = math.exp(-beat_pos * 38.0) * math.sin(two_pi * (72.0 - 250.0 * beat_pos) * beat_pos)
-            val += pulse * 0.22
-
-        # Overall fade in / fade out
-        env = 1.0
-        if t < fade_in:
-            env = t / fade_in
-        elif t > duration_sec - fade_out:
-            env = max(0.0, (duration_sec - t) / fade_out)
-
-        sample = max(-1.0, min(1.0, val * env * 0.30))
-        struct.pack_into("<h", buf, i * 2, int(sample * 32767))
-
-    with wave.open(str(out_wav), "wb") as wf:
-        wf.setnchannels(1)
-        wf.setsampwidth(2)
-        wf.setframerate(sr)
-        wf.writeframes(buf)
+    """Synthesizes a warm, copyright-free corporate ambient music bed natively via FFmpeg."""
+    dur = duration_sec + 1.0
+    fade_out_start = max(0.5, duration_sec - 1.2)
+    # Two subtle harmonic chord voicings alternating by day
+    if seed_offset % 2 == 0:
+        expr = (
+            "0.22*sin(2*PI*220*t)+0.18*sin(2*PI*261.63*t)+"
+            "0.16*sin(2*PI*329.63*t)+0.12*sin(2*PI*392*t)+"
+            "0.10*sin(2*PI*110*t)*(0.7+0.3*sin(2*PI*0.25*t))"
+        )
+    else:
+        expr = (
+            "0.22*sin(2*PI*196*t)+0.18*sin(2*PI*246.94*t)+"
+            "0.16*sin(2*PI*293.66*t)+0.12*sin(2*PI*369.99*t)+"
+            "0.10*sin(2*PI*98*t)*(0.7+0.3*sin(2*PI*0.25*t))"
+        )
+    subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-loglevel",
+            "error",
+            "-f",
+            "lavfi",
+            "-i",
+            f"aevalsrc='{expr}':s=44100:d={dur:.2f}",
+            "-af",
+            f"lowpass=f=900,afade=t=in:st=0:d=0.6,afade=t=out:st={fade_out_start:.2f}:d=1.2",
+            str(out_wav),
+        ],
+        check=True,
+    )
 
 
 def get_audio_duration(path: Path) -> float:
@@ -491,9 +472,31 @@ def get_audio_duration(path: Path) -> float:
     return float(out)
 
 
-async def synth_voice(text: str, voice: str, out_mp3: Path, rate: str = "+6%") -> None:
+import threading
+import time
+
+_TTS_LOCK = threading.Lock()
+
+
+async def _synth_voice_once(text: str, voice: str, out_mp3: Path, rate: str = "+6%") -> None:
     communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate)
     await communicate.save(str(out_mp3))
+
+
+def synth_voice_sync(text: str, voice: str, out_mp3: Path, rate: str = "+6%", retries: int = 5) -> None:
+    last_err = None
+    for attempt in range(1, retries + 1):
+        try:
+            with _TTS_LOCK:
+                asyncio.run(_synth_voice_once(text, voice, out_mp3, rate=rate))
+                time.sleep(0.15)
+            if out_mp3.exists() and out_mp3.stat().st_size > 1024:
+                return
+        except Exception as err:
+            last_err = err
+            wait_s = min(8.0, 1.0 * attempt)
+            time.sleep(wait_s)
+    raise RuntimeError(f"TTS failed after {retries} attempts ({voice}): {last_err}")
 
 
 def build_reel_video(reel: dict, out_mp4: Path, work_dir: Path) -> float:
@@ -507,7 +510,7 @@ def build_reel_video(reel: dict, out_mp4: Path, work_dir: Path) -> float:
         png_path = work_dir / f"scene_{idx}.png"
         mp3_path = work_dir / f"scene_{idx}.mp3"
         render_scene_frame(reel, scene, idx, len(scenes), png_path)
-        asyncio.run(synth_voice(scene["narration"], voice, mp3_path))
+        synth_voice_sync(scene["narration"], voice, mp3_path)
         dur = get_audio_duration(mp3_path)
         # Add brief breathing room; slightly longer hold on final CTA screen
         pad = 0.95 if idx == len(scenes) - 1 else 0.45
@@ -606,7 +609,9 @@ def build_reel_video(reel: dict, out_mp4: Path, work_dir: Path) -> float:
             "-c:v",
             "libx264",
             "-preset",
-            "medium",
+            "veryfast",
+            "-tune",
+            "stillimage",
             "-crf",
             "20",
             "-pix_fmt",
