@@ -1,0 +1,66 @@
+name: Generate 30-Day Bilingual Reels Batch
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Days to generate (e.g. 1-30 or 1-15)"
+        required: false
+        default: "1-30"
+      start_date:
+        description: "First posting date (YYYY-MM-DD, leave blank for tomorrow)"
+        required: false
+        default: ""
+      post_time:
+        description: "Daily posting time (HH:MM)"
+        required: false
+        default: "11:00"
+      site_url:
+        description: "Your MOBILYNK Netlify URL (optional)"
+        required: false
+        default: ""
+  schedule:
+    # Runs automatically on the 1st of every month at 09:00 UTC
+    - cron: "0 9 1 * *"
+
+jobs:
+  build-reels:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg, Inter font, and Python packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-inter fonts-lato
+          pip install -q pillow edge-tts
+
+      - name: Generate 30-day bilingual Reels batch
+        run: |
+          START_DATE="${{ github.event.inputs.start_date }}"
+          if [ -z "$START_DATE" ]; then
+            START_DATE=$(date -u -d "+1 day" +%Y-%m-%d)
+          fi
+          DAYS="${{ github.event.inputs.days || '1-30' }}"
+          POST_TIME="${{ github.event.inputs.post_time || '11:00' }}"
+          SITE_URL="${{ github.event.inputs.site_url }}"
+
+          ARGS=(--days "$DAYS" --start-date "$START_DATE" --time "$POST_TIME" --workers 4)
+          if [ -n "$SITE_URL" ]; then
+            ARGS+=(--site-url "$SITE_URL")
+          fi
+
+          python3 reels/generate_reels.py "${ARGS[@]}"
+
+      - name: Upload 30-Day Reels Bundle Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mobilynk-reels-30days
+          path: reels/output/
+          retention-days: 30

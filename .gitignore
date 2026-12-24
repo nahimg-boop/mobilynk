@@ -1,0 +1,6 @@
+# Generated Reel MP4 outputs (large binary files excluded from git & Netlify)
+reels/output/
+reels/.cache/
+__pycache__/
+*.pyc
+.DS_Store

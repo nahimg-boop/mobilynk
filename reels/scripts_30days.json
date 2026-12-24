@@ -1,0 +1,1502 @@
+[
+  {
+    "day": 1,
+    "lang": "es",
+    "voice": "es-US-AlonsoNeural",
+    "theme": "blue",
+    "niche": "Empresas en general",
+    "keyword": "AHORRO",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "LÍNEAS EMPRESARIALES 5G",
+        "stat": "-30%",
+        "headline": "¿Tu empresa paga de más en celulares cada mes?",
+        "subtext": "La mayoría de negocios pierden cientos al año en planes mal ajustados.",
+        "narration": "¿Sabías que tu empresa podría estar pagando hasta un treinta por ciento de más en sus líneas celulares cada mes?"
+      },
+      {
+        "type": "compare",
+        "kicker": "COMPARAMOS LAS 2 REDES LÍDERES",
+        "headline": "T-Mobile & Verizon Business en un solo lugar",
+        "bullets": [
+          "Tarifas comerciales 5G por volumen",
+          "Evaluamos cobertura real en tu código postal",
+          "Sin filas ni call centers eternos"
+        ],
+        "narration": "En Mobilynk comparamos por ti las mejores tarifas empresariales cinco G de T-Mobile y Verizon Business, revisando cobertura real en tu código postal."
+      },
+      {
+        "type": "offer",
+        "kicker": "AUDITORÍA SIN COSTO",
+        "stat": "< 24 HRS",
+        "headline": "Revisamos tu factura gratis",
+        "bullets": [
+          "Envías foto de tu factura por WhatsApp",
+          "Detectamos cargos ocultos y ahorros reales",
+          "Conservas exactamente tus mismos números"
+        ],
+        "narration": "Solo envíanos una foto de tu última factura por WhatsApp y en menos de veinticuatro horas recibes una comparativa clara de ahorro, manteniendo tus mismos números."
+      },
+      {
+        "type": "cta",
+        "kicker": "ATENCIÓN BILINGÜE · 1 A +50 LÍNEAS",
+        "headline": "Comenta AHORRO o toca el link en nuestra bio",
+        "button": "Auditoría gratis por WhatsApp",
+        "subtext": "Sin compromisos · Respuesta directa",
+        "narration": "Comenta la palabra AHORRO o toca el enlace en nuestra biografía para solicitar tu auditoría gratis hoy mismo."
+      }
+    ],
+    "caption": "¿Tu negocio paga demasiado en telefonía móvil? 📱💼\n\nCon MOBILYNK comparamos planes empresariales 5G de T-Mobile y Verizon Business para equipos de 1 a +50 líneas, reduciendo hasta un 30% tu factura mensual sin perder tus números.\n\n✅ Auditoría gratuita de tu factura en menos de 24 h\n✅ Portabilidad sin cortar tu servicio\n✅ Atención directa por WhatsApp en español e inglés\n\n👇 Comenta AHORRO o toca el LINK EN NUESTRA BIO para cotizar hoy.\n\n#Mobilynk #LineasEmpresariales #NegociosEnUSA #EmpresariosLatinos #TMobileBusiness #VerizonBusiness #AhorroEmpresarial #ReelsNegocios"
+  },
+  {
+    "day": 2,
+    "lang": "en",
+    "voice": "en-US-AndrewNeural",
+    "theme": "blue",
+    "niche": "General SMBs",
+    "keyword": "SAVE",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "5G BUSINESS MOBILE LINES",
+        "stat": "UP TO 30%",
+        "headline": "Overpaying on your company phone bill?",
+        "subtext": "Most growing teams lose hundreds every month on legacy plans.",
+        "narration": "Is your company overpaying on business cell phone lines? Most teams lose up to thirty percent every month on outdated carrier plans."
+      },
+      {
+        "type": "compare",
+        "kicker": "SIDE-BY-SIDE CARRIER ADVISORY",
+        "headline": "T-Mobile & Verizon Business compared for you",
+        "bullets": [
+          "Volume 5G business rates for 1 to 50+ lines",
+          "Real coverage check in your ZIP code",
+          "Zero call-center hold times"
+        ],
+        "narration": "At Mobilynk, we compare T-Mobile and Verizon Business side by side, check real coverage in your zip code, and handle everything directly on WhatsApp."
+      },
+      {
+        "type": "offer",
+        "kicker": "FREE BUSINESS BILL AUDIT",
+        "stat": "< 24 HRS",
+        "headline": "See your exact monthly savings",
+        "bullets": [
+          "Send a quick photo of your latest bill",
+          "We uncover hidden fees & better promos",
+          "Zero downtime — keep all existing numbers"
+        ],
+        "narration": "Send us a quick photo of your latest phone bill and get a clear savings breakdown in under twenty-four hours, with zero downtime when you switch."
+      },
+      {
+        "type": "cta",
+        "kicker": "BILINGUAL SUPPORT · EN & ES",
+        "headline": "Comment SAVE or tap the link in our bio",
+        "button": "Request Free Bill Audit",
+        "subtext": "No obligation · Direct WhatsApp advisor",
+        "narration": "Comment SAVE below or tap the link in our bio to request your free business bill audit today."
+      }
+    ],
+    "caption": "Paying too much for your company's mobile lines? 📱💼\n\nMOBILYNK helps US businesses (1 to 50+ lines) cut their monthly wireless bill by up to 30% by comparing T-Mobile and Verizon Business side by side.\n\n✅ Free bill audit in under 24 hours\n✅ Keep all your existing numbers with zero downtime\n✅ Direct bilingual WhatsApp support (EN & ES)\n\n👇 Comment SAVE or tap the LINK IN BIO to see how much your team can save.\n\n#Mobilynk #BusinessMobile #SmallBusinessUSA #TMobileBusiness #VerizonBusiness #B2BSavings #BusinessOwner #5GBusiness"
+  },
+  {
+    "day": 3,
+    "lang": "es",
+    "voice": "es-US-PalomaNeural",
+    "theme": "tmobile",
+    "niche": "Contratistas y construcción",
+    "keyword": "COTIZAR",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "PARA CONTRATISTAS Y CUADRILLAS",
+        "stat": "1 A 20+ LÍNEAS",
+        "headline": "¿Tu cuadrilla se queda sin señal en obra?",
+        "subtext": "Cada llamada perdida en campo puede ser un cliente menos.",
+        "narration": "¿Tu cuadrilla pierde señal en plena obra o pagas demasiado por datos que se agotan rápido?"
+      },
+      {
+        "type": "compare",
+        "kicker": "CONECTIVIDAD EN CAMPO",
+        "headline": "5G ilimitado + Hotspot para trabajo en calle",
+        "bullets": [
+          "Datos empresariales 5G sin límites",
+          "Hotspot incluido para tablets y cotizaciones",
+          "Comparamos T-Mobile y Verizon en tu zona"
+        ],
+        "narration": "Con Mobilynk equipamos a contratistas y equipos de construcción con datos cinco G ilimitados, hotspot incluido y la red con mejor señal en tu zona."
+      },
+      {
+        "type": "offer",
+        "kicker": "PORTABILIDAD SIN CORTES",
+        "stat": "0 CORTES",
+        "headline": "Conservas los números que tus clientes ya tienen",
+        "bullets": [
+          "Cambio coordinado sin perder ni una llamada",
+          "Opciones de renovación de teléfonos",
+          "Ahorro de hasta 30% mensual"
+        ],
+        "narration": "No pierdes tus números ni una sola llamada. Coordinamos toda la portabilidad sin cortes y con ahorros de hasta treinta por ciento."
+      },
+      {
+        "type": "cta",
+        "kicker": "SOPORTE DIRECTO POR WHATSAPP",
+        "headline": "Comenta COTIZAR o entra al link en bio",
+        "button": "Cotizar para mi equipo",
+        "subtext": "Respuesta en español e inglés",
+        "narration": "Comenta COTIZAR o entra al link en nuestra bio y recibe tu cotización en menos de veinticuatro horas."
+      }
+    ],
+    "caption": "Contratistas y empresas de construcción: no pierdan clientes por mala señal ni paguen de más por sus líneas. 🛠️📱\n\nComparamos T-Mobile y Verizon Business para darte datos 5G ilimitados, hotspot para campo y hasta 30% de ahorro manteniendo tus mismos números.\n\n👇 Comenta COTIZAR o toca el LINK EN BIO para tu revisión gratuita.\n\n#ContratistasUSA #ConstruccionUSA #NegociosLatinos #LineasEmpresariales #Mobilynk #TMobileBusiness #VerizonBusiness"
+  },
+  {
+    "day": 4,
+    "lang": "en",
+    "voice": "en-US-AvaNeural",
+    "theme": "verizon",
+    "niche": "Contractors & Field Crews",
+    "keyword": "QUOTE",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "FOR CONTRACTORS & FIELD CREWS",
+        "stat": "5G + HOTSPOT",
+        "headline": "Dropped calls on job sites cost you real money",
+        "subtext": "Reliable field connectivity shouldn't drain your monthly budget.",
+        "narration": "Dropped calls on job sites cost contractors real money. And overpaying for business phone lines hurts your margins every month."
+      },
+      {
+        "type": "compare",
+        "kicker": "BUILT FOR FIELD OPERATIONS",
+        "headline": "Coverage checked by your exact service area",
+        "bullets": [
+          "Verizon Business for highways & rural sites",
+          "T-Mobile Business for fast 5G & volume value",
+          "Mobile hotspot included for field estimates"
+        ],
+        "narration": "We match your crew with the strongest network in your service area—comparing Verizon Business and T-Mobile Business with mobile hotspot included."
+      },
+      {
+        "type": "offer",
+        "kicker": "SEAMLESS NUMBER PORTING",
+        "stat": "0 DOWNTIME",
+        "headline": "Keep the numbers your customers already call",
+        "bullets": [
+          "Coordinated switch with zero interruption",
+          "Device upgrade options for your crew",
+          "Free bill audit in under 24 hours"
+        ],
+        "narration": "You keep every single business number with zero service interruption, plus device upgrade options and a free bill audit in under twenty-four hours."
+      },
+      {
+        "type": "cta",
+        "kicker": "1 TO 50+ LINES · DIRECT WHATSAPP",
+        "headline": "Comment QUOTE or tap the link in bio",
+        "button": "Get My Crew Quote",
+        "subtext": "Bilingual advisory · English & Spanish",
+        "narration": "Comment QUOTE or tap the link in our bio to get a custom quote for your crew today."
+      }
+    ],
+    "caption": "HVAC, electrical, roofing & construction owners: stop losing signal on job sites and overpaying for mobile lines. 🛠️📶\n\nWe compare Verizon Business & T-Mobile Business for your exact ZIP code so your crew gets 5G + hotspot at up to 30% less.\n\n👇 Comment QUOTE or tap the LINK IN BIO for a free 24-hour bill audit.\n\n#ContractorsUSA #FieldService #HVACBusiness #RoofingContractor #SmallBusinessOwner #VerizonBusiness #TMobileBusiness #Mobilynk"
+  },
+  {
+    "day": 5,
+    "lang": "es",
+    "voice": "es-US-AlonsoNeural",
+    "theme": "verizon",
+    "niche": "Miedo a cambiar de compañía",
+    "keyword": "FACTURA",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "MITO #1 AL CAMBIAR DE OPERADOR",
+        "stat": "0 CORTES",
+        "headline": "¿No cambias de compañía por miedo a perder tus números?",
+        "subtext": "Es la razón #1 por la que las empresas siguen pagando tarifas viejas.",
+        "narration": "¿Sigues pagando una factura altísima solo por miedo a perder los números telefónicos de tu negocio o quedarte sin línea?"
+      },
+      {
+        "type": "compare",
+        "kicker": "MIGRACIÓN COORDINADA",
+        "headline": "Portabilidad empresarial sin cortar tu operación",
+        "bullets": [
+          "Tus clientes te siguen llamando al mismo número",
+          "Coordinamos cada paso por WhatsApp contigo",
+          "Cero tiempo muerto para tu equipo"
+        ],
+        "narration": "Con Mobilynk conservas exactamente los mismos números de tu empresa. Coordinamos toda la migración paso a paso para que no tengas ni un minuto fuera de servicio."
+      },
+      {
+        "type": "offer",
+        "kicker": "PRIMERO VES EL AHORRO",
+        "stat": "HASTA 30%",
+        "headline": "Decides solo cuando ves los números claros",
+        "bullets": [
+          "Comparativa de T-Mobile y Verizon Business",
+          "Sin compromiso ni letras pequeñas",
+          "Resultados en menos de 24 horas"
+        ],
+        "narration": "Primero revisamos tu factura gratis y ves cuánto ahorras al mes. Solo migras si realmente te conviene."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · SOCIO B2B",
+        "headline": "Comenta FACTURA o toca el link en bio",
+        "button": "Revisar mi factura gratis",
+        "subtext": "Atención 1 a 1 por WhatsApp",
+        "narration": "Comenta FACTURA o toca el link en nuestra bio y te preparamos tu comparativa en menos de veinticuatro horas."
+      }
+    ],
+    "caption": "Cambiar de operador NO significa perder tus números ni detener tu negocio. 🔄📱\n\nCon nuestra portabilidad coordinada, tu equipo mantiene exactamente los mismos números con 0 cortes y hasta 30% de ahorro mensual.\n\n👇 Comenta FACTURA o entra al LINK EN BIO para pedir tu auditoría gratis.\n\n#Portabilidad #LineasComerciales #EmprendedoresUSA #Mobilynk #TMobileBusiness #VerizonBusiness #EmpresasLatinas"
+  },
+  {
+    "day": 6,
+    "lang": "en",
+    "voice": "en-US-AndrewNeural",
+    "theme": "tmobile",
+    "niche": "Switching Fear / Number Porting",
+    "keyword": "AUDIT",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "BUSINESS WIRELESS MYTH",
+        "stat": "KEEP YOUR #s",
+        "headline": "Staying on an expensive plan out of fear of switching?",
+        "subtext": "Carriers count on you not wanting the hassle of changing.",
+        "narration": "Still paying too much on your business wireless bill because you don't want to risk losing your phone numbers or dealing with downtime?"
+      },
+      {
+        "type": "compare",
+        "kicker": "STRESS-FREE TRANSITION",
+        "headline": "We manage your number porting start to finish",
+        "bullets": [
+          "Keep 100% of your existing phone numbers",
+          "Coordinated activation with zero downtime",
+          "One dedicated WhatsApp advisor, no call centers"
+        ],
+        "narration": "We coordinate your entire transition so you keep one hundred percent of your existing numbers with zero service interruption and one dedicated WhatsApp advisor."
+      },
+      {
+        "type": "offer",
+        "kicker": "SEE THE NUMBERS FIRST",
+        "stat": "FREE AUDIT",
+        "headline": "Compare T-Mobile & Verizon before committing",
+        "bullets": [
+          "Clear side-by-side monthly cost breakdown",
+          "Ready in under 24 hours",
+          "Zero obligation to switch"
+        ],
+        "narration": "You see the exact monthly savings between T-Mobile and Verizon Business in under twenty-four hours—before making any commitment."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · B2B WIRELESS ADVISORY",
+        "headline": "Comment AUDIT or tap the link in bio",
+        "button": "Start Free Bill Audit",
+        "subtext": "1 to 50+ business lines",
+        "narration": "Comment AUDIT or tap the link in our bio to see how much your business can save."
+      }
+    ],
+    "caption": "Carriers count on you thinking switching is too complicated. It isn't. 🔄📱\n\nWith MOBILYNK, you keep every single business number with zero downtime—and you see your exact savings before you decide.\n\n👇 Comment AUDIT or tap the LINK IN BIO for a free 24-hour bill review.\n\n#BusinessWireless #NumberPorting #SmallBusinessTips #Mobilynk #TMobileBusiness #VerizonBusiness #B2B"
+  },
+  {
+    "day": 7,
+    "lang": "es",
+    "voice": "es-US-PalomaNeural",
+    "theme": "whatsapp",
+    "niche": "Cómo funciona la auditoría en 3 pasos",
+    "keyword": "AHORRO",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "EN SOLO 3 PASOS",
+        "stat": "3 PASOS",
+        "headline": "Así descubres si pagas de más en tus líneas empresariales",
+        "subtext": "Toma menos de 2 minutos desde tu celular.",
+        "narration": "En solo tres pasos y menos de dos minutos puedes descubrir cuánto dinero está perdiendo tu empresa en su factura celular."
+      },
+      {
+        "type": "compare",
+        "kicker": "PROCESO RÁPIDO Y SEGURO",
+        "headline": "Sin llamadas largas ni papeleo complicado",
+        "bullets": [
+          "1. Ingresa tu empresa, líneas y operador actual",
+          "2. Envía foto de tu factura por WhatsApp",
+          "3. Recibe tu comparativa en menos de 24 horas"
+        ],
+        "narration": "Paso uno: escribe el nombre de tu empresa, cuántas líneas tienes y tu operador actual. Paso dos: manda foto de tu factura por WhatsApp. Paso tres: recibe tu comparativa en menos de veinticuatro horas."
+      },
+      {
+        "type": "offer",
+        "kicker": "TRANSPARENCIA TOTAL",
+        "stat": "$0 COSTO",
+        "headline": "Auditoría 100% gratuita y sin compromiso",
+        "bullets": [
+          "Comparamos T-Mobile y Verizon Business",
+          "Detectamos cargos innecesarios en tu plan",
+          "Ahorro estimado de hasta 30% mensual"
+        ],
+        "narration": "La auditoría es cien por ciento gratis. Detectamos cargos ocultos y te mostramos opciones reales con T-Mobile y Verizon Business."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · RESPUESTA DIRECTA",
+        "headline": "Comenta AHORRO o entra al link en bio",
+        "button": "Hacer mi auditoría gratis",
+        "subtext": "Atención bilingüe · Español e Inglés",
+        "narration": "Comenta AHORRO o entra al link en nuestra bio y solicita tu revisión gratuita hoy."
+      }
+    ],
+    "caption": "3 pasos y menos de 2 minutos para saber si tu empresa está pagando de más en celulares. ⏱️📊\n\n1️⃣ Llena 3 datos rápidos en nuestra web\n2️⃣ Adjunta foto de tu factura en WhatsApp\n3️⃣ Recibe tu comparativa T-Mobile vs. Verizon en menos de 24 h\n\n👇 Comenta AHORRO o toca el LINK EN BIO.\n\n#AuditoriaGratis #AhorroParaEmpresas #Mobilynk #Lineas5G #EmpresariosHispanos #NegociosUSA"
+  },
+  {
+    "day": 8,
+    "lang": "en",
+    "voice": "en-US-AvaNeural",
+    "theme": "whatsapp",
+    "niche": "3-Step Bill Audit Process",
+    "keyword": "SAVE",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "TAKES UNDER 2 MINUTES",
+        "stat": "3 STEPS",
+        "headline": "How to cut your business cell bill without calling a carrier",
+        "subtext": "No 45-minute hold times. No confusing sales scripts.",
+        "narration": "Here is how to lower your company's wireless bill in under two minutes without spending an hour on hold with a carrier."
+      },
+      {
+        "type": "compare",
+        "kicker": "SIMPLE 3-STEP AUDIT",
+        "headline": "Fast, transparent & handled on WhatsApp",
+        "bullets": [
+          "1. Share company name, line count & carrier",
+          "2. Snap a photo of your latest phone bill",
+          "3. Get a T-Mobile vs. Verizon comparison < 24h"
+        ],
+        "narration": "Step one: enter your company name, line count, and current carrier. Step two: snap a photo of your latest bill on WhatsApp. Step three: get a T-Mobile versus Verizon comparison in under twenty-four hours."
+      },
+      {
+        "type": "offer",
+        "kicker": "ZERO PRESSURE",
+        "stat": "FREE",
+        "headline": "Uncover hidden fees & volume discounts",
+        "bullets": [
+          "Built for teams of 1 to 50+ lines",
+          "Save up to 30% on monthly wireless costs",
+          "Bilingual advisor assigned to your account"
+        ],
+        "narration": "Our audit is completely free and built for teams from one to over fifty lines, uncovering hidden fees and volume business discounts."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · DIRECT WHATSAPP",
+        "headline": "Comment SAVE or tap the link in bio",
+        "button": "Audit My Bill Free",
+        "subtext": "Clear comparison in under 24 hours",
+        "narration": "Comment SAVE or tap the link in our bio to start your free bill audit right now."
+      }
+    ],
+    "caption": "No 45-minute carrier hold times. Just 3 quick steps to see your real business wireless savings. ⏱️📲\n\n1️⃣ Enter 3 quick details on our page\n2️⃣ Send a photo of your latest bill via WhatsApp\n3️⃣ Receive your side-by-side T-Mobile & Verizon Business options in < 24 hrs\n\n👇 Comment SAVE or tap the LINK IN BIO.\n\n#FreeBillAudit #BusinessSavings #Mobilynk #SmallBusinessUSA #TMobileBusiness #VerizonBusiness"
+  },
+  {
+    "day": 9,
+    "lang": "es",
+    "voice": "es-US-AlonsoNeural",
+    "theme": "blue",
+    "niche": "Pequeños equipos (1 a 5 líneas)",
+    "keyword": "COTIZAR",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "PLAN PEQUEÑOS EQUIPOS",
+        "stat": "1 A 5 LÍNEAS",
+        "headline": "¿Tienes entre 1 y 5 líneas y pagas plan personal?",
+        "subtext": "Incluso con 1 sola línea ya puedes calificar a beneficios empresariales.",
+        "narration": "¿Tienes un negocio local o trabajas por tu cuenta con una a cinco líneas y todavía usas un plan personal?"
+      },
+      {
+        "type": "compare",
+        "kicker": "IDEAL PARA NEGOCIOS LOCALES",
+        "headline": "Beneficios B2B desde tu primera línea",
+        "bullets": [
+          "Datos 5G ilimitados empresariales",
+          "Hotspot móvil incluido para trabajar donde estés",
+          "Factura deducible y atención directa por WhatsApp"
+        ],
+        "narration": "Contratistas, consultorios y emprendedores pueden acceder a datos cinco G ilimitados, hotspot incluido y tarifas empresariales desde una sola línea."
+      },
+      {
+        "type": "offer",
+        "kicker": "ASESORÍA SIN INTERMEDIARIOS",
+        "stat": "T-MOBILE + VERIZON",
+        "headline": "Elegimos la red que mejor funciona en tu ciudad",
+        "bullets": [
+          "Verificamos cobertura real en tu código postal",
+          "Soporte directo en español e inglés",
+          "Portabilidad rápida sin cortes"
+        ],
+        "narration": "Revisamos la cobertura real en tu ciudad entre T-Mobile y Verizon Business para que tengas la mejor señal al menor costo."
+      },
+      {
+        "type": "cta",
+        "kicker": "PAQUETE 1 A 5 LÍNEAS",
+        "headline": "Comenta COTIZAR o toca el link en bio",
+        "button": "Cotizar plan 1–5 líneas",
+        "subtext": "Cotización directa por WhatsApp",
+        "narration": "Comenta COTIZAR o toca el link en nuestra bio y recibe tu cotización personalizada hoy."
+      }
+    ],
+    "caption": "No necesitas 50 empleados para tener tarifas empresariales 5G. 🚀📱\n\nSi tu negocio tiene de 1 a 5 líneas (contratistas, consultorios, oficinas o servicios locales), puedes acceder a planes B2B de T-Mobile y Verizon con hotspot incluido y atención directa por WhatsApp.\n\n👇 Comenta COTIZAR o toca el LINK EN BIO.\n\n#PequeñasEmpresas #EmprendedoresEnUSA #Contratistas #Mobilynk #LineasEmpresariales #NegocioLocal"
+  },
+  {
+    "day": 10,
+    "lang": "en",
+    "voice": "en-US-AndrewNeural",
+    "theme": "blue",
+    "niche": "Small Teams (1 to 5 lines)",
+    "keyword": "QUOTE",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "SMALL TEAMS PLAN",
+        "stat": "1 TO 5 LINES",
+        "headline": "Running a small business on a personal cell plan?",
+        "subtext": "You qualify for business wireless perks starting at just 1 line.",
+        "narration": "Running your business with one to five phones on a personal plan? You can qualify for real business wireless pricing starting at just one line."
+      },
+      {
+        "type": "compare",
+        "kicker": "BUILT FOR LOCAL BUSINESSES",
+        "headline": "Enterprise-grade 5G without enterprise headaches",
+        "bullets": [
+          "Unlimited 5G business data",
+          "Mobile hotspot included for on-the-go work",
+          "Direct WhatsApp support — zero wait times"
+        ],
+        "narration": "Get unlimited 5G business data, mobile hotspot included for field work, and direct WhatsApp support without waiting in carrier store lines."
+      },
+      {
+        "type": "offer",
+        "kicker": "OBJECTIVE COMPARISON",
+        "stat": "UP TO 30% OFF",
+        "headline": "T-Mobile vs. Verizon matched to your ZIP code",
+        "bullets": [
+          "Ideal for contractors, offices & solo founders",
+          "Keep your existing business phone numbers",
+          "Free quote in under 24 hours"
+        ],
+        "narration": "We compare T-Mobile and Verizon Business for your exact zip code so you get reliable signal and lower monthly costs."
+      },
+      {
+        "type": "cta",
+        "kicker": "SMALL TEAMS · 1 TO 5 LINES",
+        "headline": "Comment QUOTE or tap the link in bio",
+        "button": "Quote 1–5 Business Lines",
+        "subtext": "Fast bilingual WhatsApp support",
+        "narration": "Comment QUOTE or tap the link in our bio to quote your small team plan today."
+      }
+    ],
+    "caption": "You don't need 50 employees to unlock business 5G rates. 🚀📱\n\nOur Small Teams options (1 to 5 lines) give contractors, clinics, and local businesses unlimited 5G, mobile hotspot, and direct WhatsApp support.\n\n👇 Comment QUOTE or tap the LINK IN BIO to see current rates.\n\n#SmallBusiness #SoloPreneur #LocalBusinessUSA #Mobilynk #BusinessPhonePlans #5G"
+  },
+  {
+    "day": 11,
+    "lang": "es",
+    "voice": "es-US-PalomaNeural",
+    "theme": "tmobile",
+    "niche": "Empresas en crecimiento (6 a 20 líneas)",
+    "keyword": "AHORRO",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "PLAN MÁS POPULAR",
+        "stat": "6 A 20 LÍNEAS",
+        "headline": "¿Tu equipo creció pero tu factura celular se salió de control?",
+        "subtext": "A partir de 6 líneas desbloqueas tarifas escalonadas por volumen.",
+        "narration": "¿Tu negocio ya tiene entre seis y veinte líneas y sientes que la factura mensual crece sin parar?"
+      },
+      {
+        "type": "compare",
+        "kicker": "EMPRESAS EN CRECIMIENTO",
+        "headline": "Baja el costo por línea y centraliza tu cuenta",
+        "bullets": [
+          "Mejores tarifas escalonadas por volumen",
+          "Opciones de equipos incluidos y renovación",
+          "Una sola factura empresarial ordenada"
+        ],
+        "narration": "A partir de seis líneas accedes a tarifas escalonadas por volumen, opciones de renovación de equipos y facturación empresarial unificada."
+      },
+      {
+        "type": "offer",
+        "kicker": "COMPARATIVA EN < 24 HORAS",
+        "stat": "-30%",
+        "headline": "Ve cuánto puedes ahorrar este mismo mes",
+        "bullets": [
+          "Evaluamos T-Mobile y Verizon Business",
+          "Auditoría gratis de tu factura actual",
+          "Asesor bilingüe dedicado por WhatsApp"
+        ],
+        "narration": "Comparamos T-Mobile y Verizon Business para tu equipo y te enviamos una propuesta clara en menos de veinticuatro horas."
+      },
+      {
+        "type": "cta",
+        "kicker": "MÁS POPULAR · 6 A 20 LÍNEAS",
+        "headline": "Comenta AHORRO o entra al link en bio",
+        "button": "Cotizar 6–20 líneas",
+        "subtext": "Sin compromiso · Portabilidad sin cortes",
+        "narration": "Comenta AHORRO o entra al link en nuestra bio para cotizar tu plan de seis a veinte líneas."
+      }
+    ],
+    "caption": "Nuestro plan más solicitado: Empresas en Crecimiento (6 a 20 líneas) 📈📱\n\nDesbloquea tarifas por volumen, renovación de equipos y control centralizado en una sola factura con T-Mobile o Verizon Business.\n\n👇 Comenta AHORRO o toca el LINK EN BIO para recibir tu comparativa en < 24 h.\n\n#EmpresasEnCrecimiento #PyMEsUSA #LineasCorporativas #Mobilynk #TMobileBusiness #VerizonBusiness"
+  },
+  {
+    "day": 12,
+    "lang": "en",
+    "voice": "en-US-AvaNeural",
+    "theme": "tmobile",
+    "niche": "Growing Businesses (6 to 20 lines)",
+    "keyword": "SAVE",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "MOST POPULAR TIER",
+        "stat": "6 TO 20 LINES",
+        "headline": "Your team grew — did your wireless rates get better?",
+        "subtext": "At 6+ lines, volume business pricing can slash your per-line cost.",
+        "narration": "If your team has grown to between six and twenty lines, you shouldn't still be paying standard per-line rates."
+      },
+      {
+        "type": "compare",
+        "kicker": "GROWING BUSINESSES",
+        "headline": "Lower per-line costs + centralized billing",
+        "bullets": [
+          "Tiered volume discounts across all lines",
+          "Included device options & upgrade credits",
+          "Unified business account management"
+        ],
+        "narration": "Our most popular tier unlocks volume discounts, device upgrade options, and clean centralized billing across your entire operations or sales team."
+      },
+      {
+        "type": "offer",
+        "kicker": "BOTH TOP NETWORKS",
+        "stat": "< 24 HRS",
+        "headline": "Compare T-Mobile & Verizon side by side",
+        "bullets": [
+          "Coverage verified in your ZIP code",
+          "Zero-downtime number porting",
+          "Free bill audit before you decide"
+        ],
+        "narration": "We audit your current bill for free and deliver side-by-side T-Mobile and Verizon Business quotes in under twenty-four hours."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOST POPULAR · 6 TO 20 LINES",
+        "headline": "Comment SAVE or tap the link in bio",
+        "button": "Quote 6–20 Business Lines",
+        "subtext": "Direct WhatsApp advisory · EN & ES",
+        "narration": "Comment SAVE or tap the link in our bio to see how much your growing team can save."
+      }
+    ],
+    "caption": "Our Most Popular tier: Growing Businesses (6 to 20 lines) 📈📱\n\nUnlock better tiered volume rates, device upgrade options, and unified billing on T-Mobile or Verizon Business.\n\n👇 Comment SAVE or tap the LINK IN BIO for a free 24-hour comparison.\n\n#GrowingBusiness #B2BWireless #OperationsManager #Mobilynk #TMobileBusiness #VerizonBusiness"
+  },
+  {
+    "day": 13,
+    "lang": "es",
+    "voice": "es-US-AlonsoNeural",
+    "theme": "verizon",
+    "niche": "Flotas, logística y +20 líneas",
+    "keyword": "FLOTA",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "FLOTAS Y CORPORATIVOS",
+        "stat": "+20 LÍNEAS",
+        "headline": "¿Manejas flotas, rutas o más de 20 líneas móviles?",
+        "subtext": "Una mala señal en carretera frena entregas, ventas y despacho.",
+        "narration": "¿Tu empresa maneja cuadrillas, logística, ventas en ruta o más de veinte líneas entre teléfonos y tablets?"
+      },
+      {
+        "type": "compare",
+        "kicker": "SOLUCIÓN CORPORATIVA",
+        "headline": "Cobertura crítica + cotización corporativa a medida",
+        "bullets": [
+          "Verizon Business para carreteras y zonas industriales",
+          "T-Mobile Business para alta velocidad 5G y valor",
+          "Conectividad para celulares y tablets en campo"
+        ],
+        "narration": "Diseñamos cotizaciones corporativas cien por ciento personalizadas, combinando la fuerza de Verizon en carretera y la velocidad cinco G de T-Mobile según tus rutas."
+      },
+      {
+        "type": "offer",
+        "kicker": "SEGUIMIENTO DEDICADO",
+        "stat": "SOPORTE VIP",
+        "headline": "Un asesor asignado para toda tu cuenta",
+        "bullets": [
+          "Sin tickets eternos ni call centers",
+          "Portabilidad coordinada de toda tu flota",
+          "Auditoría gratuita de tu factura corporativa"
+        ],
+        "narration": "Tendrás soporte prioritario directo por WhatsApp y migración coordinada sin detener un solo vehículo ni vendedor."
+      },
+      {
+        "type": "cta",
+        "kicker": "CORPORATIVOS · +20 LÍNEAS",
+        "headline": "Comenta FLOTA o entra al link en bio",
+        "button": "Cotización corporativa",
+        "subtext": "Comparativa lista en menos de 24 h",
+        "narration": "Comenta FLOTA o entra al link en nuestra bio para solicitar tu auditoría corporativa gratuita."
+      }
+    ],
+    "caption": "Logística, transporte, ventas en ruta y empresas con +20 líneas 🚚📶\n\nObtén cotización corporativa personalizada para teléfonos y tablets en campo con cobertura 5G de Verizon Business y T-Mobile for Business.\n\n👇 Comenta FLOTA o toca el LINK EN BIO.\n\n#LogisticaUSA #Flotas #TransporteUSA #LineasCorporativas #VerizonBusiness #TMobileBusiness #Mobilynk"
+  },
+  {
+    "day": 14,
+    "lang": "en",
+    "voice": "en-US-AndrewNeural",
+    "theme": "verizon",
+    "niche": "Fleets & Enterprise (20+ lines)",
+    "keyword": "FLEET",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "FLEETS & ENTERPRISE",
+        "stat": "20+ LINES",
+        "headline": "Managing 20+ phones and tablets across the field?",
+        "subtext": "Every dollar saved per line multiplies fast at fleet scale.",
+        "narration": "Managing twenty or more phones and field tablets across delivery routes, crews, or multiple locations? Small per-line savings add up to thousands per year."
+      },
+      {
+        "type": "compare",
+        "kicker": "ENTERPRISE-READY CONNECTIVITY",
+        "headline": "100% custom corporate pricing & fleet coverage",
+        "bullets": [
+          "Verizon Business for highway & industrial reliability",
+          "T-Mobile Business for high-speed 5G value",
+          "Voice lines + data plans for field tablets"
+        ],
+        "narration": "We structure custom corporate quotes for both smartphones and field tablets, matching Verizon and T-Mobile coverage to your real service routes."
+      },
+      {
+        "type": "offer",
+        "kicker": "DEDICATED ACCOUNT SUPPORT",
+        "stat": "PRIORITY VIP",
+        "headline": "Direct advisor — no carrier runaround",
+        "bullets": [
+          "Zero-downtime fleet migration",
+          "Free corporate bill audit in < 24 hours",
+          "Bilingual support for your whole organization"
+        ],
+        "narration": "You get priority direct support on WhatsApp and a coordinated fleet rollout with zero downtime for your drivers or dispatchers."
+      },
+      {
+        "type": "cta",
+        "kicker": "FLEETS & CORPORATE · 20+ LINES",
+        "headline": "Comment FLEET or tap the link in bio",
+        "button": "Request Corporate Quote",
+        "subtext": "Custom audit in under 24 hours",
+        "narration": "Comment FLEET or tap the link in our bio to request your custom corporate bill audit today."
+      }
+    ],
+    "caption": "Logistics, delivery fleets & multi-location teams (20+ lines) 🚚📶\n\nSave thousands per year with 100% custom T-Mobile & Verizon Business pricing for smartphones and field tablets—backed by dedicated account support.\n\n👇 Comment FLEET or tap the LINK IN BIO.\n\n#FleetManagement #LogisticsUSA #EnterpriseMobility #VerizonBusiness #TMobileBusiness #Mobilynk"
+  },
+  {
+    "day": 15,
+    "lang": "es",
+    "voice": "es-US-PalomaNeural",
+    "theme": "tmobile",
+    "niche": "T-Mobile vs Verizon: ¿Cuál conviene?",
+    "keyword": "COMPARAR",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "T-MOBILE VS. VERIZON BUSINESS",
+        "stat": "2 REDES",
+        "headline": "¿T-Mobile o Verizon Business? No adivines cuál elegir",
+        "subtext": "Lo que funciona en la oficina puede fallar en carretera.",
+        "narration": "¿No sabes si a tu empresa le conviene más T-Mobile for Business o Verizon Business? No elijas a ciegas."
+      },
+      {
+        "type": "compare",
+        "kicker": "ASESORÍA IMPARCIAL B2B",
+        "headline": "Cada red brilla en un tipo de operación",
+        "bullets": [
+          "T-Mobile: gran velocidad 5G y valor por volumen",
+          "Verizon: cobertura sólida en carretera y campo",
+          "Revisamos tu código postal antes de recomendar"
+        ],
+        "narration": "T-Mobile destaca por velocidad cinco G y precios competitivos por volumen. Verizon brilla en carreteras, zonas industriales y operación crítica en campo."
+      },
+      {
+        "type": "offer",
+        "kicker": "COMPARAMOS POR TI",
+        "stat": "< 24 HRS",
+        "headline": "Recibe ambas propuestas lado a lado",
+        "bullets": [
+          "Mismas líneas, costos reales comparados",
+          "Sin compromiso ni vendedores insistentes",
+          "Ahorros de hasta 30% frente a tu factura actual"
+        ],
+        "narration": "Como asesores independientes, en Mobilynk te mostramos ambas opciones lado a lado en menos de veinticuatro horas para que elijas lo mejor para tu empresa."
+      },
+      {
+        "type": "cta",
+        "kicker": "SOCIO INDEPENDIENTE B2B",
+        "headline": "Comenta COMPARAR o toca el link en bio",
+        "button": "Comparar ambas redes",
+        "subtext": "Revisión gratis por WhatsApp",
+        "narration": "Comenta COMPARAR o toca el link en nuestra bio y recibe tu comparativa gratis hoy."
+      }
+    ],
+    "caption": "¿T-Mobile for Business o Verizon Business? 🤔📶\n\nNo tienes que adivinar ni hablar con dos vendedores distintos. En MOBILYNK evaluamos tu código postal y te mostramos ambas propuestas lado a lado en menos de 24 horas.\n\n👇 Comenta COMPARAR o toca el LINK EN BIO.\n\n#TMobileBusiness #VerizonBusiness #5GEmpresarial #Mobilynk #NegociosUSA #TelefoniaEmpresarial"
+  },
+  {
+    "day": 16,
+    "lang": "en",
+    "voice": "en-US-AvaNeural",
+    "theme": "tmobile",
+    "niche": "T-Mobile vs Verizon Objective Comparison",
+    "keyword": "COMPARE",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "T-MOBILE VS. VERIZON BUSINESS",
+        "stat": "2 TOP NETWORKS",
+        "headline": "Which carrier is actually better for your business?",
+        "subtext": "Stop guessing — compare both networks side by side.",
+        "narration": "T-Mobile for Business or Verizon Business? Don't guess which carrier is better for your team or spend hours talking to two separate sales reps."
+      },
+      {
+        "type": "compare",
+        "kicker": "INDEPENDENT B2B ADVISORY",
+        "headline": "Matched to how and where your team works",
+        "bullets": [
+          "T-Mobile: fast 5G speeds & sharp volume pricing",
+          "Verizon: strong highway & industrial field reach",
+          "ZIP-code coverage verified before switching"
+        ],
+        "narration": "T-Mobile delivers fast 5G and competitive volume pricing, while Verizon excels on highways, industrial zones, and rural job sites. We check your exact zip code first."
+      },
+      {
+        "type": "offer",
+        "kicker": "ONE CLEAR PROPOSAL",
+        "stat": "< 24 HRS",
+        "headline": "Both quotes side by side in under 24 hours",
+        "bullets": [
+          "Honest comparison with zero carrier bias",
+          "Up to 30% monthly savings potential",
+          "Direct WhatsApp support in English & Spanish"
+        ],
+        "narration": "As an independent B2B partner, Mobilynk sends you both quotes side by side in under twenty-four hours so you make the smartest decision."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · T-MOBILE & VERIZON",
+        "headline": "Comment COMPARE or tap the link in bio",
+        "button": "Compare Both Networks",
+        "subtext": "Free audit · 1 to 50+ lines",
+        "narration": "Comment COMPARE or tap the link in our bio to get your free side-by-side comparison."
+      }
+    ],
+    "caption": "T-Mobile for Business vs. Verizon Business — which one wins for your company? 🤔📶\n\nSkip talking to two separate carrier reps. MOBILYNK checks coverage in your ZIP code and sends both quotes side by side in under 24 hours.\n\n👇 Comment COMPARE or tap the LINK IN BIO.\n\n#TMobileBusiness #VerizonBusiness #Business5G #Mobilynk #SmallBusinessUSA #WirelessAdvisory"
+  },
+  {
+    "day": 17,
+    "lang": "es",
+    "voice": "es-US-AlonsoNeural",
+    "theme": "blue",
+    "niche": "Cargos ocultos en la factura",
+    "keyword": "FACTURA",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "REVISA TU ÚLTIMA FACTURA",
+        "stat": "3 FUGAS",
+        "headline": "3 cargos silenciosos que inflan tu factura móvil cada mes",
+        "subtext": "Muchas empresas los pagan durante años sin notarlo.",
+        "narration": "Tres fugas de dinero que vemos casi todas las semanas cuando auditamos facturas móviles de empresas."
+      },
+      {
+        "type": "compare",
+        "kicker": "LO QUE DETECTAMOS EN AUDITORÍAS",
+        "headline": "¿Cuántos de estos estás pagando hoy?",
+        "bullets": [
+          "Líneas de ex-empleados todavía activas",
+          "Add-ons, seguros o datos que nadie usa",
+          "Planes viejos sin descuentos por volumen B2B"
+        ],
+        "narration": "Uno: líneas de exempleados que siguen cobrándose. Dos: seguros y extras que nadie usa. Tres: planes viejos sin descuentos comerciales por volumen."
+      },
+      {
+        "type": "offer",
+        "kicker": "AUDITORÍA GRATUITA",
+        "stat": "HASTA 30%",
+        "headline": "Nosotros revisamos línea por línea por ti",
+        "bullets": [
+          "Mandas foto de tu factura por WhatsApp",
+          "Recibes reporte claro de ahorro en < 24 h",
+          "Sin costo y sin compromiso"
+        ],
+        "narration": "Envíanos una foto de tu factura por WhatsApp y la revisamos línea por línea gratis para mostrarte cuánto puedes ahorrar cada mes."
+      },
+      {
+        "type": "cta",
+        "kicker": "DEJA DE PAGAR DE MÁS",
+        "headline": "Comenta FACTURA o entra al link en bio",
+        "button": "Auditar mi factura gratis",
+        "subtext": "MOBILYNK · Atención directa B2B",
+        "narration": "Comenta FACTURA o entra al link en nuestra bio para tu auditoría gratuita hoy mismo."
+      }
+    ],
+    "caption": "3 fugas silenciosas que vemos cada semana en facturas empresariales 🔍💸\n\n1. Líneas de ex-empleados aún activas\n2. Extras y seguros que nadie utiliza\n3. Tarifas viejas sin descuento comercial por volumen\n\nRevisamos tu factura gratis en menos de 24 horas.\n👇 Comenta FACTURA o toca el LINK EN BIO.\n\n#FinanzasEmpresariales #AhorroNegocios #Mobilynk #LineasEmpresariales #EmpresariosLatinos"
+  },
+  {
+    "day": 18,
+    "lang": "en",
+    "voice": "en-US-AndrewNeural",
+    "theme": "blue",
+    "niche": "Hidden Wireless Bill Fees",
+    "keyword": "AUDIT",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "CHECK YOUR LATEST BILL",
+        "stat": "3 LEAKS",
+        "headline": "3 hidden leaks inflating your company phone bill",
+        "subtext": "Most owners don't spot these until we audit their statement.",
+        "narration": "Here are three silent money leaks we spot almost every week when auditing business cell phone bills."
+      },
+      {
+        "type": "compare",
+        "kicker": "COMMON BILLING LEAKS",
+        "headline": "Are any of these hiding on your bill?",
+        "bullets": [
+          "Lines for former employees still billing monthly",
+          "Unused add-ons, features & oversized plans",
+          "Legacy pricing missing B2B volume discounts"
+        ],
+        "narration": "First, lines for former employees still being billed. Second, unused add-ons and oversized data tiers. Third, legacy plans missing modern B2B volume discounts."
+      },
+      {
+        "type": "offer",
+        "kicker": "FREE LINE-BY-LINE AUDIT",
+        "stat": "UP TO 30%",
+        "headline": "Let us audit your statement in under 24 hours",
+        "bullets": [
+          "Just send a photo of your latest bill on WhatsApp",
+          "We compare T-Mobile & Verizon Business options",
+          "100% free with zero obligation"
+        ],
+        "narration": "Send us a quick photo of your latest bill on WhatsApp and we will audit it line by line for free in under twenty-four hours."
+      },
+      {
+        "type": "cta",
+        "kicker": "STOP OVERPAYING CARRIERS",
+        "headline": "Comment AUDIT or tap the link in bio",
+        "button": "Get My Free Bill Audit",
+        "subtext": "MOBILYNK · Direct B2B Advisory",
+        "narration": "Comment AUDIT or tap the link in our bio to stop overpaying on your company phone bill."
+      }
+    ],
+    "caption": "3 silent money leaks hiding on business wireless bills 🔍💸\n\n1. Former employees' lines still active\n2. Unused add-ons & oversized tiers\n3. Legacy rates missing B2B volume discounts\n\nWe audit your bill line by line for FREE in under 24 hours.\n👇 Comment AUDIT or tap the LINK IN BIO.\n\n#BusinessExpenses #CostSavings #SmallBusinessOwner #Mobilynk #WirelessAudit #B2B"
+  },
+  {
+    "day": 19,
+    "lang": "es",
+    "voice": "es-US-PalomaNeural",
+    "theme": "whatsapp",
+    "niche": "Cero call centers — Atención directa por WhatsApp",
+    "keyword": "WHATSAPP",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "ADIÓS A LOS CALL CENTERS",
+        "stat": "0 ESPERAS",
+        "headline": "¿Cansado de pasar 45 minutos en espera con tu operador?",
+        "subtext": "Tu tiempo como dueño de negocio vale demasiado.",
+        "narration": "¿Cansado de marcar mil opciones automáticas y perder cuarenta y cinco minutos en espera cada vez que necesitas agregar o cambiar una línea?"
+      },
+      {
+        "type": "compare",
+        "kicker": "ATENCIÓN HUMANA REAL",
+        "headline": "Tu asesor empresarial directo en WhatsApp",
+        "bullets": [
+          "Hablas con un asesor real, no con robots",
+          "Soporte antes y después de activar tus líneas",
+          "Atención bilingüe en español e inglés"
+        ],
+        "narration": "Con Mobilynk tienes un asesor empresarial real directo en tu WhatsApp, en español o inglés, desde la cotización hasta después de activar cada línea."
+      },
+      {
+        "type": "offer",
+        "kicker": "AHORRA TIEMPO Y PRESUPUESTO",
+        "stat": "T-MOBILE · VERIZON",
+        "headline": "Tarifas B2B 5G con servicio de primera",
+        "bullets": [
+          "Planes para 1 a +50 líneas",
+          "Auditoría gratuita de tu factura actual",
+          "Ahorro estimado de hasta 30% mensual"
+        ],
+        "narration": "Ahorras horas cada mes y hasta un treinta por ciento en tu factura con planes empresariales de T-Mobile y Verizon Business."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · WHATSAPP DIRECTO",
+        "headline": "Comenta WHATSAPP o toca el link en bio",
+        "button": "Hablar con un asesor",
+        "subtext": "Respuesta rápida en tu idioma",
+        "narration": "Comenta WHATSAPP o toca el link en nuestra bio para hablar hoy mismo con tu asesor."
+      }
+    ],
+    "caption": "Tu tiempo como empresario vale demasiado para perderlo en un call center. ⏰❌\n\nCon MOBILYNK gestionas tus líneas empresariales de T-Mobile y Verizon Business directo por WhatsApp con un asesor bilingüe real.\n\n👇 Comenta WHATSAPP o toca el LINK EN BIO.\n\n#AtencionDirecta #EmpresariosUSA #Mobilynk #WhatsAppBusiness #LineasEmpresariales"
+  },
+  {
+    "day": 20,
+    "lang": "en",
+    "voice": "en-US-AvaNeural",
+    "theme": "whatsapp",
+    "niche": "No Call Centers — Direct WhatsApp Support",
+    "keyword": "WHATSAPP",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "NO MORE CALL CENTERS",
+        "stat": "ZERO HOLD",
+        "headline": "Tired of 45-minute hold times just to manage a phone line?",
+        "subtext": "Business owners shouldn't have to fight automated menus.",
+        "narration": "Tired of fighting automated menus and waiting forty-five minutes on hold just to add a line or fix a billing issue?"
+      },
+      {
+        "type": "compare",
+        "kicker": "REAL HUMAN ADVISORY",
+        "headline": "A dedicated wireless advisor right on WhatsApp",
+        "bullets": [
+          "Message a real advisor assigned to your account",
+          "Fast support before & after activation",
+          "Fully bilingual team (English & Spanish)"
+        ],
+        "narration": "With Mobilynk, you message a dedicated human advisor right on WhatsApp—in English or Spanish—before, during, and after your lines are activated."
+      },
+      {
+        "type": "offer",
+        "kicker": "SAVE TIME & MONEY",
+        "stat": "UP TO 30% OFF",
+        "headline": "5G business rates + concierge-level support",
+        "bullets": [
+          "T-Mobile & Verizon Business options",
+          "Teams of 1 to 50+ lines",
+          "Free bill audit in under 24 hours"
+        ],
+        "narration": "You get sharper T-Mobile and Verizon Business pricing plus concierge-level support for teams from one to over fifty lines."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · DIRECT SUPPORT",
+        "headline": "Comment WHATSAPP or tap the link in bio",
+        "button": "Chat With an Advisor",
+        "subtext": "Fast, clear B2B quotes",
+        "narration": "Comment WHATSAPP or tap the link in our bio to connect directly with an advisor today."
+      }
+    ],
+    "caption": "Your time is too valuable to spend on hold with a carrier call center. ⏰❌\n\nWith MOBILYNK, you get T-Mobile & Verizon Business 5G plans backed by a real bilingual advisor directly on WhatsApp.\n\n👇 Comment WHATSAPP or tap the LINK IN BIO.\n\n#BusinessOwnerLife #NoCallCenters #Mobilynk #SmallBusinessSupport #B2BWireless"
+  },
+  {
+    "day": 21,
+    "lang": "es",
+    "voice": "es-US-AlonsoNeural",
+    "theme": "blue",
+    "niche": "Renovación de equipos para tu personal",
+    "keyword": "EQUIPOS",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "RENOVACIÓN DE DISPOSITIVOS",
+        "stat": "EQUIPOS 5G",
+        "headline": "¿Necesitas renovar los celulares de tu equipo sin descapitalizarte?",
+        "subtext": "Los planes empresariales incluyen promociones que no ves en planes personales.",
+        "narration": "¿Tu personal trabaja con teléfonos lentos o con la pantalla rota y no quieres hacer un gasto enorme de golpe?"
+      },
+      {
+        "type": "compare",
+        "kicker": "PROMOCIONES COMERCIALES VIGENTES",
+        "headline": "Equipos incluidos y renovación para tu negocio",
+        "bullets": [
+          "Opciones de smartphones y tablets 5G",
+          "Tarifas comerciales por volumen en T-Mobile y Verizon",
+          "Facturación unificada fácil de controlar"
+        ],
+        "narration": "Los planes empresariales de T-Mobile y Verizon Business ofrecen promociones vigentes de renovación y equipos incluidos para cuadrillas, ventas y oficinas."
+      },
+      {
+        "type": "offer",
+        "kicker": "ACTUALIZA Y AHORRA",
+        "stat": "< 24 HRS",
+        "headline": "Muchas empresas renuevan equipos y aún así pagan menos",
+        "bullets": [
+          "Revisamos tu factura actual sin costo",
+          "Te mostramos costo mensual con equipos incluidos",
+          "Portabilidad sin cortar tus líneas"
+        ],
+        "narration": "Muchas empresas logran renovar los equipos de su personal y aun así bajar su factura mensual. Te mostramos los números exactos en menos de veinticuatro horas."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · PLANES + EQUIPOS",
+        "headline": "Comenta EQUIPOS o toca el link en bio",
+        "button": "Ver promos de equipos",
+        "subtext": "Para negocios de 1 a +50 líneas",
+        "narration": "Comenta EQUIPOS o toca el link en nuestra bio para conocer las promociones vigentes para tu negocio."
+      }
+    ],
+    "caption": "¿Tu equipo necesita teléfonos o tablets nuevas? 📱⚡\n\nCon tarifas comerciales de T-Mobile y Verizon Business muchas empresas renuevan sus dispositivos y aún así reducen su factura mensual.\n\n👇 Comenta EQUIPOS o toca el LINK EN BIO para ver las promos vigentes.\n\n#EquiposEmpresariales #Renovacion5G #Mobilynk #NegociosEnUSA #TMobileBusiness #VerizonBusiness"
+  },
+  {
+    "day": 22,
+    "lang": "en",
+    "voice": "en-US-AndrewNeural",
+    "theme": "blue",
+    "niche": "Device Upgrades for Your Team",
+    "keyword": "DEVICES",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "BUSINESS DEVICE UPGRADES",
+        "stat": "NEW 5G GEAR",
+        "headline": "Need to upgrade your team's phones without draining cash?",
+        "subtext": "Business accounts unlock device promos personal plans don't offer.",
+        "narration": "Is your team working on slow, outdated phones and you don't want to drain cash buying new devices upfront?"
+      },
+      {
+        "type": "compare",
+        "kicker": "CURRENT B2B PROMOTIONS",
+        "headline": "Smartphones & field tablets on business rates",
+        "bullets": [
+          "Included device options & upgrade credits",
+          "Compare T-Mobile & Verizon Business promos",
+          "One clean monthly business invoice"
+        ],
+        "narration": "Business accounts with T-Mobile and Verizon unlock strong device upgrade options and field tablet plans—all under one clean monthly invoice."
+      },
+      {
+        "type": "offer",
+        "kicker": "UPGRADE & STILL SAVE",
+        "stat": "< 24 HRS",
+        "headline": "See your monthly total with new devices included",
+        "bullets": [
+          "Free comparison against your current bill",
+          "Zero-downtime porting for all numbers",
+          "Dedicated bilingual WhatsApp support"
+        ],
+        "narration": "Many companies upgrade their team's phones and still lower their monthly wireless bill. Get your exact numbers in under twenty-four hours."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · PLANS + DEVICES",
+        "headline": "Comment DEVICES or tap the link in bio",
+        "button": "Check Device Promos",
+        "subtext": "For teams of 1 to 50+ lines",
+        "narration": "Comment DEVICES or tap the link in our bio to check current business device promotions."
+      }
+    ],
+    "caption": "Upgrade your team's smartphones & field tablets without draining cash flow. 📱⚡\n\nSee current T-Mobile & Verizon Business device promotions compared side by side against your existing bill.\n\n👇 Comment DEVICES or tap the LINK IN BIO.\n\n#BusinessDevices #TeamUpgrades #Mobilynk #SmallBusinessUSA #TMobileBusiness #VerizonBusiness"
+  },
+  {
+    "day": 23,
+    "lang": "es",
+    "voice": "es-US-PalomaNeural",
+    "theme": "verizon",
+    "niche": "Soporte bilingüe (Español e Inglés)",
+    "keyword": "BILINGUE",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "SOPORTE 100% BILINGÜE",
+        "stat": "ESPAÑOL · INGLÉS",
+        "headline": "¿Te cuesta entender contratos y facturas móviles en inglés?",
+        "subtext": "En tu negocio cada término y cargo debe estar 100% claro.",
+        "narration": "¿Alguna vez firmaste un plan celular empresarial sin entender del todo las letras pequeñas o los cargos extra en inglés?"
+      },
+      {
+        "type": "compare",
+        "kicker": "CLARIDAD EN TU IDIOMA",
+        "headline": "Asesoría empresarial clara en español e inglés",
+        "bullets": [
+          "Te explicamos cada tarifa y descuento sin rodeos",
+          "Soporte para ti y para tu equipo bilingüe",
+          "Comunicación directa por WhatsApp"
+        ],
+        "narration": "En Mobilynk te atendemos en español o inglés con total transparencia. Te explicamos cada tarifa, descuento y condición antes de activar."
+      },
+      {
+        "type": "offer",
+        "kicker": "RESPALDO REAL",
+        "stat": "T-MOBILE + VERIZON",
+        "headline": "Las 2 redes líderes con asesoría que sí te entiende",
+        "bullets": [
+          "Auditoría gratuita de tu factura en < 24 h",
+          "Ahorro de hasta 30% mensual",
+          "Portabilidad sin cortar tu servicio"
+        ],
+        "narration": "Combinamos las dos redes empresariales líderes de Estados Unidos con un acompañamiento cercano y bilingüe."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · ESPAÑOL & ENGLISH",
+        "headline": "Comenta BILINGUE o toca el link en bio",
+        "button": "Cotizar en mi idioma",
+        "subtext": "Sin compromisos · Respuesta rápida",
+        "narration": "Comenta BILINGUE o toca el link en nuestra bio y recibe tu cotización clara hoy mismo."
+      }
+    ],
+    "caption": "Tus líneas empresariales merecen claridad total en el idioma que prefieras. 🌎📱\n\nEn MOBILYNK te asesoramos en español e inglés para comparar T-Mobile y Verizon Business sin letras pequeñas ni sorpresas en tu factura.\n\n👇 Comenta BILINGUE o toca el LINK EN BIO.\n\n#EmpresariosLatinosEnUSA #SoporteBilingue #Mobilynk #NegociosHispanos #LineasEmpresariales"
+  },
+  {
+    "day": 24,
+    "lang": "en",
+    "voice": "en-US-AvaNeural",
+    "theme": "verizon",
+    "niche": "Bilingual Teams (English & Spanish)",
+    "keyword": "BILINGUAL",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "ENGLISH & SPANISH SUPPORT",
+        "stat": "BILINGUAL B2B",
+        "headline": "Got a bilingual crew? Your wireless support should be too.",
+        "subtext": "Clear communication prevents costly billing mistakes.",
+        "narration": "Manage a bilingual team or prefer clear support in both English and Spanish? Your business wireless advisor should speak your team's language."
+      },
+      {
+        "type": "compare",
+        "kicker": "BUILT FOR REAL WORKFORCES",
+        "headline": "Clear quotes & ongoing support in EN and ES",
+        "bullets": [
+          "Zero fine-print surprises on your monthly bill",
+          "Direct WhatsApp support for owners & managers",
+          "Fast onboarding for crews of 1 to 50+ lines"
+        ],
+        "narration": "Mobilynk provides crystal-clear quotes, bill audits, and ongoing WhatsApp support in both English and Spanish—with zero fine-print surprises."
+      },
+      {
+        "type": "offer",
+        "kicker": "TOP 5G NETWORKS",
+        "stat": "UP TO 30% OFF",
+        "headline": "T-Mobile & Verizon Business compared for free",
+        "bullets": [
+          "Side-by-side proposal in under 24 hours",
+          "Keep your existing phone numbers",
+          "Coverage verified by ZIP code"
+        ],
+        "narration": "We compare T-Mobile and Verizon Business for your zip code and show you how to cut your monthly bill by up to thirty percent."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · ENGLISH & ESPAÑOL",
+        "headline": "Comment BILINGUAL or tap the link in bio",
+        "button": "Get Your Bilingual Quote",
+        "subtext": "Free audit in under 24 hours",
+        "narration": "Comment BILINGUAL or tap the link in our bio to get started with a free bill audit."
+      }
+    ],
+    "caption": "If your team is bilingual, your wireless support should be too. 🌎📱\n\nMOBILYNK delivers T-Mobile & Verizon Business 5G plans with transparent, direct WhatsApp support in both English and Spanish.\n\n👇 Comment BILINGUAL or tap the LINK IN BIO.\n\n#BilingualBusiness #USBusiness #Mobilynk #TMobileBusiness #VerizonBusiness #SmallBusinessOwners"
+  },
+  {
+    "day": 25,
+    "lang": "es",
+    "voice": "es-US-AlonsoNeural",
+    "theme": "tmobile",
+    "niche": "Clientes actuales de AT&T / prepago (Metro, Cricket, Boost)",
+    "keyword": "CAMBIO",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "¿USAS AT&T O LÍNEAS PREPAGO?",
+        "stat": "COMPARA HOY",
+        "headline": "¿Tu negocio sigue en AT&T, Metro, Cricket o Boost?",
+        "subtext": "Mira cuánto podrías mejorar en velocidad 5G y costo mensual.",
+        "narration": "¿Las líneas de tu negocio están en AT&T, Metro, Cricket o Boost? Esto puede interesarte mucho."
+      },
+      {
+        "type": "compare",
+        "kicker": "DA EL SALTO A 5G EMPRESARIAL",
+        "headline": "Prioridad empresarial + tarifas por volumen",
+        "bullets": [
+          "Datos 5G empresariales de alta velocidad",
+          "Hotspot incluido y mejor estabilidad en horas pico",
+          "Unifica todas tus líneas en una sola cuenta B2B"
+        ],
+        "narration": "Al pasar tu equipo a planes empresariales de T-Mobile o Verizon Business obtienes mejor estabilidad cinco G, hotspot incluido y todo unificado en una sola factura."
+      },
+      {
+        "type": "offer",
+        "kicker": "CAMBIO SIN DOLORES DE CABEZA",
+        "stat": "0 CORTES",
+        "headline": "Traes tus mismos números y ahorras hasta 30%",
+        "bullets": [
+          "Auditoría gratuita de tu factura actual",
+          "Te mostramos ambas redes en menos de 24 h",
+          "Soporte directo por WhatsApp"
+        ],
+        "narration": "Traes tus mismos números sin cortes y ves exactamente cuánto ahorras antes de dar el paso."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · PORTABILIDAD B2B",
+        "headline": "Comenta CAMBIO o entra al link en bio",
+        "button": "Comparar mi plan actual",
+        "subtext": "Revisión 100% gratis",
+        "narration": "Comenta CAMBIO o entra al link en nuestra bio y compara tu plan actual en menos de veinticuatro horas."
+      }
+    ],
+    "caption": "¿Tu empresa aún está en AT&T o usando líneas prepago (Metro, Cricket, Boost)? 📱🔄\n\nDescubre cómo pasar a una sola cuenta empresarial 5G de T-Mobile o Verizon Business con hotspot incluido, 0 cortes y hasta 30% de ahorro.\n\n👇 Comenta CAMBIO o toca el LINK EN BIO.\n\n#PortabilidadUSA #NegociosLatinos #Mobilynk #TMobileBusiness #VerizonBusiness #5GEmpresarial"
+  },
+  {
+    "day": 26,
+    "lang": "en",
+    "voice": "en-US-AndrewNeural",
+    "theme": "tmobile",
+    "niche": "Switching from AT&T or Prepaid (Metro/Cricket/Boost)",
+    "keyword": "SWITCH",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "ON AT&T OR PREPAID LINES?",
+        "stat": "UPGRADE TO B2B",
+        "headline": "Still running your crew on AT&T, Metro, Cricket, or Boost?",
+        "subtext": "See what real business 5G rates look like for your team.",
+        "narration": "Still running your business on AT&T or piecing together prepaid lines like Metro, Cricket, or Boost?"
+      },
+      {
+        "type": "compare",
+        "kicker": "UNIFIED BUSINESS WIRELESS",
+        "headline": "Business 5G priority + one simple monthly bill",
+        "bullets": [
+          "Unlimited 5G business data & mobile hotspot",
+          "Volume pricing across 1 to 50+ lines",
+          "Compare T-Mobile & Verizon side by side"
+        ],
+        "narration": "Moving to a unified T-Mobile or Verizon Business account gives your crew business 5G performance, mobile hotspot, and volume pricing on one simple bill."
+      },
+      {
+        "type": "offer",
+        "kicker": "SMOOTH TRANSITION",
+        "stat": "0 DOWNTIME",
+        "headline": "Bring all your numbers & cut costs up to 30%",
+        "bullets": [
+          "Free 24-hour bill comparison",
+          "Keep every existing phone number",
+          "Direct WhatsApp support in EN & ES"
+        ],
+        "narration": "Bring all your existing numbers with zero downtime and see your exact savings in under twenty-four hours."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · EASY B2B SWITCH",
+        "headline": "Comment SWITCH or tap the link in bio",
+        "button": "Compare My Current Plan",
+        "subtext": "100% free bill audit",
+        "narration": "Comment SWITCH or tap the link in our bio to compare your current plan for free."
+      }
+    ],
+    "caption": "Running your business on AT&T or multiple prepaid lines? 📱🔄\n\nSee how a unified T-Mobile or Verizon Business 5G account can give your team better reliability and lower monthly costs—while keeping all your numbers.\n\n👇 Comment SWITCH or tap the LINK IN BIO.\n\n#SwitchAndSave #BusinessMobile #Mobilynk #TMobileBusiness #VerizonBusiness #SmallBusiness"
+  },
+  {
+    "day": 27,
+    "lang": "es",
+    "voice": "es-US-PalomaNeural",
+    "theme": "blue",
+    "niche": "Ejemplo numérico de ahorro anual",
+    "keyword": "AHORRO",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "HAZ LA CUENTA ANUAL",
+        "stat": "X 12 MESES",
+        "headline": "Ahorrar $15 por línea al mes cambia tu presupuesto anual",
+        "subtext": "En un equipo de 10 líneas, eso son $1,800 al año de vuelta a tu negocio.",
+        "narration": "A veces quince o veinte dólares de ahorro por línea parecen poco, pero multiplícalo por tu equipo y por doce meses."
+      },
+      {
+        "type": "compare",
+        "kicker": "IMPACTO REAL EN TU FLUJO",
+        "headline": "Dinero que se queda en tu empresa, no en el operador",
+        "bullets": [
+          "5 líneas: cientos de dólares ahorrados al año",
+          "10 a 20 líneas: miles de dólares cada año",
+          "Misma o mejor señal 5G con T-Mobile o Verizon"
+        ],
+        "narration": "En un equipo de diez líneas, optimizar tu plan puede devolverte casi dos mil dólares al año sin sacrificar señal ni velocidad cinco G."
+      },
+      {
+        "type": "offer",
+        "kicker": "CALCULA TU AHORRO REAL",
+        "stat": "< 24 HRS",
+        "headline": "Te damos el cálculo exacto con tu factura real",
+        "bullets": [
+          "Sin estimaciones al aire",
+          "Comparativa personalizada por WhatsApp",
+          "Auditoría 100% gratuita"
+        ],
+        "narration": "No te quedes con dudas. Envíanos tu factura y en menos de veinticuatro horas te damos el cálculo exacto para tu negocio."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · AHORRO B2B",
+        "headline": "Comenta AHORRO o entra al link en bio",
+        "button": "Calcular mi ahorro anual",
+        "subtext": "Gratis y sin compromiso",
+        "narration": "Comenta AHORRO o entra al link en nuestra bio para calcular cuánto puede ahorrar tu empresa este año."
+      }
+    ],
+    "caption": "Multiplica el ahorro por línea × 12 meses 💡📊\n\nAhorrar solo $15–$20 por línea en un equipo de 10 personas devuelve más de $1,800 al año a tu negocio—sin perder señal ni tus números.\n\n👇 Comenta AHORRO o toca el LINK EN BIO para calcular tu ahorro real en < 24 h.\n\n#AhorroAnual #FinanzasDeNegocios #Mobilynk #LineasEmpresariales #EmpresariosUSA"
+  },
+  {
+    "day": 28,
+    "lang": "en",
+    "voice": "en-US-AvaNeural",
+    "theme": "blue",
+    "niche": "Annual Savings Math",
+    "keyword": "SAVE",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "DO THE ANNUAL MATH",
+        "stat": "$1,800+/YR",
+        "headline": "Saving $15 per line adds up fast over 12 months",
+        "subtext": "On a 10-line team, that's $1,800+ kept in your business every year.",
+        "narration": "Saving fifteen dollars per phone line might sound small—until you multiply it by ten lines and twelve months. That's eighteen hundred dollars back in your business every year."
+      },
+      {
+        "type": "compare",
+        "kicker": "REAL BOTTOM-LINE IMPACT",
+        "headline": "Keep cash in your company, not with your carrier",
+        "bullets": [
+          "5 lines: hundreds saved every single year",
+          "10–20+ lines: thousands back in your budget",
+          "Top 5G networks: T-Mobile & Verizon Business"
+        ],
+        "narration": "Whether you run five lines or fifty, optimizing your wireless contract puts real money back into your bottom line—on T-Mobile or Verizon Business 5G."
+      },
+      {
+        "type": "offer",
+        "kicker": "EXACT NUMBERS, NOT GUESSES",
+        "stat": "FREE AUDIT",
+        "headline": "Get your custom annual savings report in < 24h",
+        "bullets": [
+          "Snap a photo of your latest bill on WhatsApp",
+          "Zero downtime when switching",
+          "No obligation to change"
+        ],
+        "narration": "Send us a quick photo of your latest bill on WhatsApp and get your exact annual savings report in under twenty-four hours."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · B2B WIRELESS",
+        "headline": "Comment SAVE or tap the link in bio",
+        "button": "Calculate My Savings",
+        "subtext": "Free 24-hour bill audit",
+        "narration": "Comment SAVE or tap the link in our bio to calculate your company's annual savings today."
+      }
+    ],
+    "caption": "Do the 12-month math on your wireless bill 💡📊\n\nSaving just $15/line on a 10-line team puts $1,800+ back into your business every year—without giving up 5G reliability or your phone numbers.\n\n👇 Comment SAVE or tap the LINK IN BIO for your exact savings breakdown.\n\n#BusinessProfit #AnnualSavings #SmallBusinessFinance #Mobilynk #TMobileBusiness #VerizonBusiness"
+  },
+  {
+    "day": 29,
+    "lang": "es",
+    "voice": "es-US-AlonsoNeural",
+    "theme": "whatsapp",
+    "niche": "Cobertura verificada por código postal",
+    "keyword": "COBERTURA",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "ANTES DE MIGRAR",
+        "stat": "TU ZIP CODE",
+        "headline": "No firmes un plan 5G sin verificar tu código postal primero",
+        "subtext": "La cobertura real cambia de una zona industrial a otra.",
+        "narration": "Antes de contratar o cambiar tus líneas empresariales, hay un paso clave que muchos pasan por alto: verificar la cobertura real en tu código postal."
+      },
+      {
+        "type": "compare",
+        "kicker": "EVALUACIÓN REAL DE SEÑAL",
+        "headline": "Revisamos cobertura donde tu equipo realmente trabaja",
+        "bullets": [
+          "Oficina, rutas de entrega y zonas de obra",
+          "Comparamos T-Mobile y Verizon Business",
+          "Te recomendamos la opción más confiable y rentable"
+        ],
+        "narration": "En Mobilynk evaluamos la cobertura donde tu personal realmente trabaja cada día, comparando T-Mobile y Verizon Business para recomendarte la red más sólida."
+      },
+      {
+        "type": "offer",
+        "kicker": "SEÑAL + AHORRO",
+        "stat": "HASTA 30%",
+        "headline": "Mejor señal en campo y menor factura cada mes",
+        "bullets": [
+          "Planes de 1 a +50 líneas",
+          "Auditoría gratuita en menos de 24 horas",
+          "Atención directa y bilingüe por WhatsApp"
+        ],
+        "narration": "Así logras mejor señal en campo y hasta un treinta por ciento de ahorro mensual sin sorpresas."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · COBERTURA 5G",
+        "headline": "Comenta COBERTURA o toca el link en bio",
+        "button": "Verificar mi código postal",
+        "subtext": "Asesoría gratuita por WhatsApp",
+        "narration": "Comenta COBERTURA o toca el link en nuestra bio para evaluar tu código postal gratis hoy."
+      }
+    ],
+    "caption": "Antes de cambiar tus líneas empresariales, verifica la cobertura real en tu código postal. 📍📶\n\nEn MOBILYNK evaluamos dónde trabaja tu equipo y comparamos T-Mobile y Verizon Business para darte señal confiable + hasta 30% de ahorro.\n\n👇 Comenta COBERTURA o toca el LINK EN BIO.\n\n#Cobertura5G #LineasEmpresariales #Mobilynk #TMobileBusiness #VerizonBusiness #NegociosUSA"
+  },
+  {
+    "day": 30,
+    "lang": "en",
+    "voice": "en-US-AndrewNeural",
+    "theme": "whatsapp",
+    "niche": "ZIP Code Coverage Check + Monthly Close",
+    "keyword": "COVERAGE",
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "BEFORE YOU SWITCH",
+        "stat": "YOUR ZIP CODE",
+        "headline": "Never switch business wireless without a ZIP coverage check",
+        "subtext": "Real-world 5G strength varies from office parks to job sites.",
+        "narration": "Before switching your company's phone lines, never skip this step: verify real 5G coverage in the exact zip codes where your team works."
+      },
+      {
+        "type": "compare",
+        "kicker": "VERIFIED SIGNAL + SAVINGS",
+        "headline": "We test your area across both top business networks",
+        "bullets": [
+          "Offices, highways & active job sites checked",
+          "T-Mobile & Verizon Business side by side",
+          "Data-backed recommendation — zero guesswork"
+        ],
+        "narration": "At Mobilynk, we check coverage across your offices, routes, and job sites—comparing T-Mobile and Verizon Business so you get reliable signal with zero guesswork."
+      },
+      {
+        "type": "offer",
+        "kicker": "START NEXT MONTH SAVING",
+        "stat": "UP TO 30% OFF",
+        "headline": "Lock in lower business wireless costs this week",
+        "bullets": [
+          "Free bill audit delivered in under 24 hours",
+          "Keep every number with zero downtime",
+          "Direct bilingual WhatsApp support"
+        ],
+        "narration": "Start next month with lower wireless costs, zero downtime, and a dedicated bilingual advisor on WhatsApp."
+      },
+      {
+        "type": "cta",
+        "kicker": "MOBILYNK · 5G BUSINESS ADVISORY",
+        "headline": "Comment COVERAGE or tap the link in bio",
+        "button": "Check My ZIP & Savings",
+        "subtext": "Free audit · 1 to 50+ lines",
+        "narration": "Comment COVERAGE or tap the link in our bio to check your zip code and claim your free bill audit today."
+      }
+    ],
+    "caption": "Start next month paying less for stronger 5G business coverage. 📍📶\n\nWe verify real signal in your exact ZIP codes and compare T-Mobile & Verizon Business side by side—completely free in under 24 hours.\n\n👇 Comment COVERAGE or tap the LINK IN BIO.\n\n#5GCoverage #BusinessWireless #Mobilynk #SmallBusinessUSA #TMobileBusiness #VerizonBusiness"
+  }
+]
